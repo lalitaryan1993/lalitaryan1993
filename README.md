@@ -1,14 +1,16 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Lalit%20Aryan&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20LLM%20Apps%20and%20AI%20Agents&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Lalit%20Aryan&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20AI%20Agents%20%E2%80%A2%20Desktop%20%26%20Android%20Apps&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
 
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=640&lines=Building+AI-native+products+end-to-end;LLMs+%7C+AI+Agents+%7C+MCP+%7C+RAG;Claude+%E2%80%A2+OpenAI+%E2%80%A2+Gemini+integrations;Laravel+%2B+React+%2B+TypeScript;Shipping+open-source+AI+apps+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=640&lines=Building+AI-native+products+end-to-end;DropWave%3A+phone+%E2%86%94+PC+%E2%86%94+TV%2C+open+source;LLMs+%7C+AI+Agents+%7C+MCP+%7C+RAG;Claude+%E2%80%A2+OpenAI+%E2%80%A2+Gemini+integrations;Laravel+%2B+React+%2B+TypeScript;Shipping+open-source+AI+apps+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
+<img src="https://img.shields.io/badge/Open%20to%20work-AI%20%C2%B7%20Full%20Stack%20%C2%B7%20Desktop%20%26%20Android-22C55E?style=for-the-badge&logo=handshake&logoColor=white" />
+<br/>
 <a href="https://lalitaryan.com/"><img src="https://img.shields.io/badge/Portfolio-lalitaryan.com-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/lalit-aryan/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:lalitaryan1993@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -26,7 +28,7 @@ const lalit = {
   focus:       ["LLM-powered apps", "AI Agents", "Model Context Protocol (MCP)", "AI automation"],
   llms:        ["Anthropic Claude", "OpenAI GPT", "Google Gemini"],
   stack:       ["Laravel 13", "PHP 8.x", "React 19", "TypeScript", "Inertia.js", "Tailwind CSS"],
-  building:    "Open-source, self-hosted AI products for finance & business",
+  building:    ["DropWave (phone ↔ PC ↔ TV, Windows + Android)", "open-source AI products for finance & business"],
   writing:     "AI, Claude, MCP, Laravel & PHP deep-dives on LinkedIn",
   motto:       "Ship the product, not just the prompt.",
 };
@@ -41,7 +43,25 @@ const lalit = {
 
 ---
 
-### 🚀 Featured AI Projects
+### 🚀 Featured Projects
+
+<table>
+<tr>
+<td valign="top">
+
+#### 🌊 [DropWave](https://github.com/lalitaryan1993/dropwave) — your phone, PCs and TV on your own Wi-Fi
+Free, open-source **Windows + Android + Android TV** app. The phone on the PC (calls and video calls, SMS, OTP, notifications, webcam, screen mirroring and control), files between PCs, phones and TVs, phone to phone **without internet**, a TV remote, a QR / barcode scanner that types into the PC, dictation, and a **Print shop** counter QR. No cloud, no account, no ads.
+
+<a href="https://github.com/lalitaryan1993/dropwave/releases/latest"><img src="https://img.shields.io/github/v/release/lalitaryan1993/dropwave?style=flat-square&label=Download&color=6d5dfc" /></a>
+<a href="https://dropwave.lalitaryan.com"><img src="https://img.shields.io/badge/Website-dropwave.lalitaryan.com-19b5d8?style=flat-square" /></a>
+<img src="https://img.shields.io/github/stars/lalitaryan1993/dropwave?style=flat-square" />
+
+`Electron` `React` `Kotlin` `Capacitor` `WebRTC` `C++ (Windows virtual camera)` `Node.js`
+
+</td>
+</tr>
+</table>
+
 
 <table>
 <tr>
@@ -65,18 +85,18 @@ Open-source ERP: Accounting, Payroll, HRIS, Invoicing, Budgets & an **AI assista
 <tr>
 <td width="50%" valign="top">
 
-#### 💬 [Codex — AI Chatbot](https://github.com/lalitaryan1993/codex)
-Conversational AI chatbot built on the OpenAI API.
-
-`JavaScript` `Vite` `OpenAI API`
-
-</td>
-<td width="50%" valign="top">
-
 #### 📺 [TV Hub Premium](https://github.com/lalitaryan1993/tvhub-premium)
 Free live TV app for Android TV: one-click free Indian channels, Hindi-first rows, auto **channel health check** and English/Hinglish UI. [**⬇️ Download APK**](https://github.com/lalitaryan1993/tvhub-premium/releases/latest)
 
 `Kotlin` `Android TV` `Media3 ExoPlayer`
+
+</td>
+<td width="50%" valign="top">
+
+#### 📄 [Developer Resume Templates](https://github.com/lalitaryan1993/lalit-aryan-resume)
+Four responsive resume templates (Classic, Sidebar, Timeline, Compact), print and PDF ready, themed with CSS variables.
+
+`HTML` `CSS`
 
 </td>
 </tr>
@@ -130,7 +150,7 @@ End-to-end clinic + optical shop system in production: patients, eye tests, pres
 **🧱 Backend · Frontend · Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,kotlin,androidstudio,nodejs,ts,js,react,nextjs,tailwind,mysql,postgres,redis,docker,git,github,vscode,figma,wordpress&perline=9" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,kotlin,androidstudio,electron,cpp,nodejs,ts,js,react,nextjs,tailwind,mysql,postgres,redis,docker,git,github,vscode,figma,wordpress&perline=9" />
 </p>
 
 ---
@@ -170,10 +190,11 @@ End-to-end clinic + optical shop system in production: patients, eye tests, pres
 
 ### 🔭 Currently
 
+- 🌊 Shipping **DropWave** — v1.13 out now, Microsoft Store next
 - 🔨 Building **FinPilot AI** — AI-first personal finance OS
 - 🧪 Exploring **RAG, vector search & evals** for production LLM apps
 - 🔌 Writing custom **MCP servers & Claude Agent Skills**
-- 🤝 Open to **AI Engineer / Full Stack AI** roles & collaborations
+- 💼 **Open to work:** AI Engineer, Full Stack (Laravel + React) and Desktop / Android roles, full-time or contract — [LinkedIn](https://www.linkedin.com/in/lalit-aryan/) · [lalitaryan.com](https://lalitaryan.com/)
 
 ---
 
