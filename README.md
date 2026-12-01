@@ -52,6 +52,7 @@ const lalit = {
 #### 🌊 [DropWave](https://github.com/lalitaryan1993/dropwave) — your phone, PCs and TV on your own Wi-Fi
 Free, open-source **Windows + Android + Android TV** app. The phone on the PC (calls and video calls, SMS, OTP, notifications, webcam, screen mirroring and control), files between PCs, phones and TVs, phone to phone **without internet**, a TV remote, a QR / barcode scanner that types into the PC, dictation, and a **Print shop** counter QR. No cloud, no account, no ads.
 
+<a href="https://apps.microsoft.com/detail/9MT1LJ95VB1H?mode=direct"><img src="https://img.shields.io/badge/Microsoft%20Store-Get%20it-0078D4?style=flat-square&logo=windows&logoColor=white" /></a>
 <a href="https://github.com/lalitaryan1993/dropwave/releases/latest"><img src="https://img.shields.io/github/v/release/lalitaryan1993/dropwave?style=flat-square&label=Download&color=6d5dfc" /></a>
 <a href="https://dropwave.lalitaryan.com"><img src="https://img.shields.io/badge/Website-dropwave.lalitaryan.com-19b5d8?style=flat-square" /></a>
 <img src="https://img.shields.io/github/stars/lalitaryan1993/dropwave?style=flat-square" />
@@ -190,7 +191,7 @@ End-to-end clinic + optical shop system in production: patients, eye tests, pres
 
 ### 🔭 Currently
 
-- 🌊 Shipping **DropWave** — v1.13 out now, Microsoft Store next
+- 🌊 Shipping **DropWave** — now on the [Microsoft Store](https://apps.microsoft.com/detail/9MT1LJ95VB1H?mode=direct), v1.13 on GitHub
 - 🔨 Building **FinPilot AI** — AI-first personal finance OS
 - 🧪 Exploring **RAG, vector search & evals** for production LLM apps
 - 🔌 Writing custom **MCP servers & Claude Agent Skills**
