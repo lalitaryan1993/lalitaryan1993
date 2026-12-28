@@ -124,9 +124,19 @@ End-to-end clinic + optical shop system in production: patients, eye tests, pres
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+#### 🎓 [Shiksha Rath Foundation](https://shiksharathfoundation.org) — NGO Website & Student Management
+Live bilingual (EN/HI) platform for a Haryana non-profit that coaches village children for Navodaya, free of cost: admissions, donation records with receipts, student management, a **free study library** for Class 4 to 12 and **40 admin sections on one API**. Pages are readable by AI assistants through **WebMCP** tools. **129 feature tests**. [Case study](https://lalitaryan.com/projects/shiksha-rath-foundation/)
+
+`Laravel 13` `React 19` `TypeScript` `Inertia.js` `Sanctum` `MySQL` `WebMCP`
+
+</td>
+</tr>
 </table>
 
-> 🧑‍💻 Both are built with an **AI-assisted engineering workflow** — Claude Code, project `CLAUDE.md` playbooks, custom skills and MCP servers.
+> 🧑‍💻 All three are built with an **AI-assisted engineering workflow** — Claude Code, project `CLAUDE.md` playbooks, custom skills and MCP servers.
 
 
 ---
